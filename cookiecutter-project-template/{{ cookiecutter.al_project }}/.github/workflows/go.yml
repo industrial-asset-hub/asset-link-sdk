@@ -24,7 +24,7 @@ jobs:
       - name: Prepare Environment
         uses: ./.github/actions/prepare
       - name: Run golangci-lint
-        uses: golangci/golangci-lint-action@v9
+        uses: golangci/golangci-lint-action@v10
         with:
           version: ${{'{{'}} env.GO_LINT_VERSION {{'}}'}}
 
